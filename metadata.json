@@ -1,0 +1,6 @@
+{
+  "name": "TeleAgent Studio",
+  "description": "Telegram AI Agent Manager va Gemini Bot Backend boshqaruv paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
